@@ -1,0 +1,77 @@
+@import './base.css';
+
+#app {
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  font-weight: normal;
+}
+
+#app { text-align: center; }
+
+/* Utility: centered page wrapper to horizontally center content */
+.centered-page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 1.5rem 1rem;
+  display: block;
+  text-align: left;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+/* Focus visible for keyboard navigation */
+a:focus-visible {
+  outline: 3px solid #2b6cb0;
+  outline-offset: 2px;
+}
+
+@media (max-width: 1024px) {
+  body {
+    display: block;
+  }
+
+  #app {
+    padding: 1.25rem;
+  }
+
+  .centered-page {
+    padding: 1.5rem 1rem;
+  }
+}
+
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  max-width: 100%;
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    padding: 0 2rem;
+  }
+}
